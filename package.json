@@ -1,0 +1,11 @@
+{
+    "name": "todoo",
+    "version": "1.0.0",
+    "description": "A simple to-do list app",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "echo 'start '"
+    },
+    "author": "Pavlo Kataranchuk",
+    "license": "MIT"
+}

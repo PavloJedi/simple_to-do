@@ -30,6 +30,22 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-around;
+
+  li {
+    font-size: 17px;
+    cursor: grab;
+  }
+
+  li:active {
+    cursor: grabbing;
+  }
+}
+
+.drag-over {
+  outline: 2px dashed #888;
+}
+.dragging {
+  opacity: 0.5;
 }
 
 .removeTaskButton {
